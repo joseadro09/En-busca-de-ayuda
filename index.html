@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Un Espacio para Ti</title>
+    <style>
+        /* Variables de diseño para cambiar colores fácilmente */
+        :root {
+            --bg-color: #fcf9f5;
+            --text-main: #2c3e50;
+            --text-muted: #5a6b7c;
+            --accent-color: #e5a99e;
+            --card-bg: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 650px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+            padding-top: 2rem;
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: var(--text-main);
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            font-style: italic;
+        }
+
+        .intro-card {
+            background-color: var(--card-bg);
+            padding: 1.5rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+            margin-bottom: 2.5rem;
+            border-left: 4px solid var(--accent-color);
+        }
+
+        .intro-card p {
+            color: var(--text-main);
+            font-size: 1.05rem;
+        }
+
+        h2 {
+            font-size: 1.4rem;
+            margin-bottom: 1.5rem;
+            color: var(--text-main);
+            letter-spacing: -0.5px;
+        }
+
+        .tips-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .tip-item {
+            background-color: var(--card-bg);
+            padding: 1.5rem;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+            transition: transform 0.2s ease;
+        }
+
+        .tip-item:hover {
+            transform: translateY(-2px);
+        }
+
+        .tip-number {
+            display: inline-block;
+            font-size: 0.85rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            color: var(--accent-color);
+            margin-bottom: 0.5rem;
+            letter-spacing: 1px;
+        }
+
+        .tip-item h3 {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+            color: var(--text-main);
+        }
+
+        .tip-item p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 4rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(0,0,0,0.05);
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        /* Animación sutil de entrada */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .container {
+            animation: fadeIn 0.6s ease-out;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <header>
+            <h1>Cuando te sientas solo</h1>
+            <p>Un recordatorio de que este momento es transitorio.</p>
+        </header>
+
+        <main>
+            <div class="intro-card">
+                <p>Sentirse solo no significa que estés defectuoso o que siempre vas a estar así. Es una señal de tu mente y cuerpo pidiendo conexión o un respiro. Aquí hay algunas acciones esenciales y simples para dar el primer paso hoy:</p>
+            </div>
+
+            <h2>Cosas esenciales que puedes hacer:</h2>
+
+            <div class="tips-list">
+                
+                <div class="tip-item">
+                    <span class="tip-number">01. Cambia tu entorno físico</span>
+                    <h3>Sal a caminar</h3>
+                    <p>El simple hecho de moverte a un espacio diferente (un parque, una cafetería o simplemente dar la vuelta a la manzana) cambia el estímulo visual de tu cerebro y reduce la sensación de encierro.</p>
+                </div>
+
+                <div class="tip-item">
+                    <span class="tip-number">02. Elige un consumo activo</span>
+                    <h3>Evita el scroll infinito</h3>
+                    <p>Revisar redes sociales de forma pasiva suele empeorar la soledad. En su lugar, lee un libro, mira una película que te encante o escucha un podcast interactivo. Ocupa tu mente con una narrativa real.</p>
+                </div>
+
+                <div class="tip-item">
+                    <span class="tip-number">03. Haz algo con tus manos</span>
+                    <h3>Crea o limpia algo pequeño</h3>
+                    <p>Cocinar algo simple, ordenar tu escritorio o dibujar ayuda a "aterrizar" tus pensamientos en el mundo físico, distrayendo la mente de la rumiación negativa.</p>
+                </div>
+
+                <div class="tip-item">
+                    <span class="tip-number">04. Una interacción de bajo impacto</span>
+                    <h3>Conecta sin presiones</h3>
+                    <p>No necesitas una conversación profunda. Escríbele a un amigo un meme, saluda al cajero de la tienda o asiste a un lugar público. Estar cerca del flujo de la vida ayuda a recordar que eres parte de ella.</p>
+                </div>
+
+                <div class="tip-item">
+                    <span class="tip-number">05. Sé amable contigo</span>
+                    <h3>Valida lo que sientes</h3>
+                    <p>Acepta que hoy es un día difícil y está bien no ser productivo al 100%. Trátate como tratarías a un amigo que te dice que se siente solo.</p>
+                </div>
+
+            </div>
+        </main>
+
+        <footer>
+            <p>Haz una sola cosa a la vez. Todo va a estar bien.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
